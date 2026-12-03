@@ -134,6 +134,12 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   url    = "https://github.com/go-fleettools/staletools"
   blurb  = "Which installed Go tools were built with an older toolchain, and of those which actually parse Go source, because only for those is staleness a wrong answer. Also finds duplicates and older releases of themselves."
 [[params.repos]]
+  name   = "offload"
+  status = "ready"
+  label  = "v0.1.0"
+  url    = "https://github.com/go-fleettools/offload"
+  blurb  = "Runs `go test`, fuzz, bench and build on a shared remote host instead of the workstation, pinned to idle physical cores (4 always kept free) so concurrent runs never share one."
+[[params.repos]]
   name   = "modfloor"
   status = "ready"
   label  = "v0.13.0"
