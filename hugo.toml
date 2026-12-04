@@ -130,9 +130,9 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
 [[params.repos]]
   name   = "staletools"
   status = "ready"
-  label  = "v0.6.0"
+  label  = "v0.8.0"
   url    = "https://github.com/go-fleettools/staletools"
-  blurb  = "Which installed Go tools were built with an older toolchain, and of those which actually parse Go source, because only for those is staleness a wrong answer. Also finds duplicates and older releases of themselves."
+  blurb  = "Which installed Go tools were built with an older toolchain, and of those which actually parse Go source, because only for those is staleness a wrong answer. Also finds duplicates and older releases of themselves. Since v0.8.0 a private module, which sum.golang.org cannot confirm, is verified by rebuilding it from source and comparing the binary: 3 new verdicts (`REBUILT-OK`, `REBUILD-MISMATCH`, `UNREBUILDABLE`)."
 [[params.repos]]
   name   = "offload"
   status = "ready"
